@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Portfolio</title>
+    <style>
+       
+        body{
+            background-color: #7288AE;
+            margin:0px;
+            padding:0px;
+            
+           
+           
+        }
+       
+        .nav{
+    background-color: #111844;
+    margin:20px;
+    padding:15px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-radius:15px;
+
+}
+
+a{
+    text-decoration: none;
+    transition: 0.3s;
+}
+a:hover{
+    text-decoration: underline !important ;
+    color:#EAE0CF;
+}
+    #logo{
+    background-color: #EAE0CF;
+    color: #111844;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    font-size: 40px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+        
+#lin{
+    text-align: right;
+    font-size: 28pt;
+    
+}
+
+a{ text-align:right;
+    margin-right:180px;
+    font-size: 30px;
+}
+a:visited{
+    color:#EAE0CF;
+   
+}
+a:link{
+    text-decoration: dashed ;
+     color:#7288AE;
+}
+.hero{
+       display:flex;
+       
+}
+.intro{
+    font-weight: bolder;
+    border: dark  #111844;
+    height: 550px;
+    width: 600px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    margin:40px;
+    font-size: 22pt;
+    border-radius: 30px;
+    margin-top:60px;
+    margin-left:60px;
+    text-align: justify;
+ cursor: grab;
+}
+h1{
+    color:#7288AE;
+   
+}
+#img{
+     border: dark  #111844;
+    height: 600px;
+    width: 400px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:10px;
+    margin:40px;
+    font-size: 22pt;
+    border-radius: 50% 10% 50% 10%;
+    margin-top:60px;
+    margin-left: 350px;
+   
+}
+img:hover{
+  box-shadow: 30px 30px 20px #EAE0CF;
+   cursor: 
+}
+#about{
+     font-weight: bolder;
+    border: dark  #111844;
+    height: 400px;
+    width: 600px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    margin:50%;
+    font-size: 22pt;
+    border-radius: 30px;
+    margin-top:190px;
+    margin-left:360px;
+    text-align: justify;
+    cursor: move;
+    margin-bottom: 400px;
+}
+#about:hover{
+    background-color: #7288AE ;
+    color:  #111844;
+}
+#edu{
+     font-weight: bolder;
+    border: dark  #111844;
+    height: 400px;
+    width: 600px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    margin:50px;
+    font-size: 22pt;
+    border-radius: 30px;
+    text-align: justify;
+    margin-bottom: 300px;
+    }
+#edu:hover{ 
+text-shadow: 9px 8px 19px #EAE0CF;
+}
+ #work{
+    display: flex;
+    margin-top: 300px;
+} 
+#skill:hover{
+    font-family: cursive;
+     height: 600px;
+    width: 600px
+}
+#skill{
+     font-weight: bolder;
+     border: dark  #111844;
+    height: 400px;
+    width: 400px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    font-size: 22pt;
+    border-radius: 30px;
+    text-align: justify;
+    margin-top: 10px;
+    margin-bottom: 100px;
+    margin-right: 200px;
+    margin-left: 200px;
+}
+#skill-box ul{
+     
+    padding-left:40px;
+  
+}
+#tech:hover{
+    font-family: cursive;
+     height: 600px;
+    width: 600px
+}
+#project{
+     font-weight: bolder;
+     border: dark  #111844;
+    height: 700px;
+    width: 1600px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    margin:50px;
+    font-size: 22pt;
+    border-radius: 30px;
+    text-align: justify;
+    
+}
+#project ul{
+     
+    padding-left:40px;
+  
+}
+#head{
+    color: #7288AE ;
+    text-align: center;
+    font-size: 55pt;
+}
+#Projects{
+    display: flex;
+}
+#tech{
+     font-weight: bolder;
+     border: dark  #111844;
+    height: 400px;
+    width: 400px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    margin:50px;
+    font-size: 22pt;
+    border-radius: 30px;
+    text-align: left;
+   margin-top: 10px;
+    margin-right: 200px;
+    margin-left: 300px;
+}
+
+#tech ul{
+     
+    padding-left:40px;
+  
+}
+#project:hover{
+    background-color:#EAE0CF  ;
+    color:  #111844;
+
+}
+#galary{
+    display: flex;
+    margin-top: 200px;
+    margin: 40px;
+    
+     
+}
+ .imga{
+        margin-right: 80px; 
+    
+   
+} 
+.imgc{
+        margin-left: 180px; 
+    
+   
+} 
+#imgb{
+    display: flex;
+    margin: 40px;
+    margin-top: 190px;
+    margin-right: 40px; 
+    height: 600px;
+    width: 800px;
+    
+}
+
+#post{
+    display: flex;
+    margin-top: 190px;
+    margin: 40px;
+    margin-right: 180px; 
+   
+    
+}
+#footer{
+     border: dark  #111844;
+    height: 200px;
+    width: 1700px;
+    background-color:  #111844;
+    color:#EAE0CF ;
+    padding:40px;
+    font-size: 22pt;
+    text-align: justify;
+    margin-top: 190px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+    
+        <h1 id="logo">F</h1>
+    
+        <div class="menu">
+            <a href="#About Me" >About Me</a>
+            <a href="#Education">Education</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Projects">projects</a>
+            <a href="#Contact">Contact</a>
+        </div>
+    
+    </div>
+   
+<div class="hero">
+<div class="intro">
+    <h3>Hello, It's Me</h3>
+    <h1 >Farah Rehman</h1>
+    <h3>And I'm a <span>Web Developer in Progress</span></h3>
+    
+    <p>
+        I'm a passionate Computer Science student currently learning Web Development.
+        I enjoy turning ideas into responsive and user-friendly websites using HTML and CSS.
+        Every project I build helps me improve my skills, and I'm excited to continue
+        learning JavaScript, React, and modern web technologies.
+    </p>
+        </div>
+        <div id="img">
+            <img src="image.png" alt=""width="100%">
+        </div>
+        </div>
+        
+<div id="about">
+    
+     <h2 id="About Me">About Me</h2>
+    <p>
+        A motivated BS Computer Science student with an interest in electronics, UI design,
+        and technology. Passionate about learning new skills and building practical projects
+        to enhance technical knowledge and creativity.
+    </p>
+    <br>
+    <br>
+    
+    <hr style="color: #111844;">
+</div>
+    
+    <div id="edu">
+    <h2 id="Education">Education</h2>
+    <ul>
+        <li>
+            <strong style="color:#7288AE;">BS Computer Science</strong><br>
+            Benazir Women University, Peshawar (Currently Studying)
+        </li>
+        <br>
+        <li>
+            <strong style="color:#7288AE;">FSc Pre-Medical</strong><br>
+            PMDC, Peshawar
+        </li>
+    </ul>
+    </div>
+    <hr id="hr">
+    <div id="work">
+    <div id="skill">
+    <h2 id="Skills">Skills</h2>
+    <ul>
+        <li>Basic UI Design (Canva, Figma)</li>
+        <li>Microsoft Office (Basic)</li>
+        <li>Basic Electronics & Circuit Building</li>
+        <li>Problem Solving & Creativity</li>
+        <li>Basic HTML and CSS</li>
+    </ul>
+</div>
+
+<div id="tech">
+    <h2 >Technical Interests</h2>
+    <ul>
+        <li>Electronics Hobby Projects</li>
+        <li>UI/UX Design</li>
+        <li>Web Development (Learning Phase)</li>
+    </ul>
+    </div>
+    </div>
+    <hr>
+    <div id="Projects">
+    <div id="project">
+        <h2 id="head" >Projects</h2>
+        <ul>
+            <li>
+                <strong>CV Design</strong>
+                <ul>
+                    <li>Designed a professional CV using Canva and Figma</li>
+                    <li>Focused on layout, readability, and clean structure</li>
+                </ul>
+            </li>
+    <br>
+            <li>
+                <strong>Poster Designs</strong>
+                <ul>
+                    <li>Created posters including Pizza, Burger, and Ferrari themes</li>
+                    <li>Used Canva and Figma for design, colors, and typography</li>
+                </ul>
+            </li>
+    <br>
+            <li>
+                <strong>Motion Light Sensor Circuit</strong>
+                <ul>
+                    <li>Built a basic motion/light sensor circuit using electronic components</li>
+                    <li>Worked with resistors, LEDs, and sensors</li>
+                    <li>Improved troubleshooting and practical electronics skills</li>
+                </ul>
+            </li>
+        </ul>
+        </div>
+        </div>
+        <div id="galary">
+            <div class="imga">
+            <img src="instra post.jpeg" alt="" width="300px">
+            </div>
+            <div class="imga">
+            <img src="cv.jpeg" alt="" width="300px"  height="440px" >
+            </div>
+            <div class="imga">
+            <img src="shirt design.jpeg" alt="" width="300px" height="440px">
+            </div>
+            <div class="imga">
+                <img src="droneweb.jpeg" alt="" width="550px" height="440px">
+            </div>
+            </div>
+
+            <div id="imgb">
+            <div class="imgc">
+                <img src="bg remover clone.jpeg" alt="" width="600px">
+            </div>
+            <div class="imgc">
+                <img src="BMW post.jpeg" alt="" width="600px">
+            </div>
+                </div>
+                
+
+            <div id="post">
+                <div class="imga">
+                <img src="welcome login.jpeg" alt="" width="500px" height="360px" >
+                </div>
+                <div class="imga">
+                    <img src="fries poster (1).jpeg" alt="" width="500px"  height="360px";>
+                </div>
+                    <div class="imga">
+                        <img src="pizza poster.jpeg" alt="" width="500px" height="360px">
+                    </div>
+                </div>
+    
+    
+    <div id="footer" >
+    <h2 id="Contact">Contact</h2>
+    <ul>
+        <li>📞03028066406</li>
+        <li>📟lillykhan1044@gmail.com</li>
+     <ul>
+</div>
+
+    
+</body>
+</html>
